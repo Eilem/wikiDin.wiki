@@ -8,3 +8,7 @@
 - [Settings](https://github.com/Eilem/wikiDin/wiki/Settings)
 
 
+### Banner
+- [Banner](https://github.com/Eilem/wikiDin/wiki/Banner)
+
+
