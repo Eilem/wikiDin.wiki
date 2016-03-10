@@ -1,6 +1,6 @@
 ##Entity ***Menu Page***
 
-> table: menu_cat
+> table: page_cat
 
 
 ### Fields
