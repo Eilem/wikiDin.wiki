@@ -1,4 +1,4 @@
-##Entity *** Settings***
+##Entity ***Settings***
 
 > table: settings
 
